@@ -23,6 +23,7 @@ export default function SiteFooter() {
           <Link href="/our-services">Solutions</Link>
           <Link href="/industries-we-serve">Industries</Link>
           <Link href="/why-ccentrik">Why Ccentrik</Link>
+          <Link href="/careers">Careers</Link>
           <Link href="/contact-us">Contact</Link>
         </div>
         <div>

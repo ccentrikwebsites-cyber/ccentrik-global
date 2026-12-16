@@ -9,10 +9,18 @@ const links = [
   ["/our-services", "Solutions"],
   ["/industries-we-serve", "Industries"],
   ["/why-ccentrik", "Why Ccentrik"],
+  ["/careers", "Careers"],
   ["/contact-us", "Contact"],
 ];
 
 const megaData = {
+  "/careers": {
+    title: "Find your next opportunity",
+    columns: [
+      [["Explore opportunities", "/careers#opportunities"]],
+      [["Careers at Ccentrik", "/careers"]],
+    ],
+  },
   "/about-us": {
     title: "About Ccentrik Global",
     columns: [
