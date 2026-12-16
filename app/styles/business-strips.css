@@ -62,7 +62,7 @@
 .business-strip-button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
 @media (max-width: 800px) {
   .business-strip { grid-template-columns: minmax(0, 1fr); }
-  .business-strip-content { padding: 36px 7vw 48px; }
+  .business-strip-content { padding: 36px var(--content-gutter) 48px; }
   .business-strip-content h2 { font-size: clamp(30px, 7.8vw, 40px); max-width: 440px; margin-bottom: 18px; }
   .business-strip-content p { font-size: 16px; margin-bottom: 25px; }
 }

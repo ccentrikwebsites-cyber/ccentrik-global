@@ -211,7 +211,7 @@ export default async function GlobalContentPage({ params, searchParams }) {
           </div>
         </section>
         <GlobalSignal />
-        <section className="inner-intro section-shell">
+        <section className={`inner-intro inner-intro-${pageKey} section-shell`}>
           <p className="kicker dark">Ccentrik Global</p>
           <div>
             <h2>{data.heading}</h2>
