@@ -3,6 +3,7 @@ import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import CardSlider from "../components/CardSlider";
+import ClientSlider from "../components/ClientSlider";
 import HeroLeadForm from "../components/HeroLeadForm";
 import GlobalSignal from "../components/GlobalSignal";
 import BusinessStrip from "../components/BusinessStrip";
@@ -147,7 +148,7 @@ export default function Home() {
                 their talent needs.
               </p>
             </div>
-            <div className="client-logo-stage" aria-label="Our clients">
+            <ClientSlider>
               {clients.map(([name, src], index) => (
                 <article
                   className="client-logo-card"
@@ -168,7 +169,7 @@ export default function Home() {
                   <p>{name}</p>
                 </article>
               ))}
-            </div>
+            </ClientSlider>
             <div className="clients-progress" aria-hidden="true">
               <span>Our client portfolio</span>
               <i><b /></i>

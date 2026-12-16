@@ -44,6 +44,7 @@
   min-height: 470px;
   perspective: 1100px;
 }
+.clients-slider-controls { display: none; }
 .client-logo-card {
   --client-pop: 0;
   --client-scale: .72;
@@ -192,5 +193,32 @@
     transform: none !important;
   }
   .clients-progress { display: none; }
+}
+
+/* Touch layouts use a swipe rail; desktop keeps the paired docking sequence. */
+@media (max-width: 900px) {
+  .clients-pinned-panel { gap: 24px; }
+  .clients-slider-controls { display: flex; margin: 0; }
+  .clients-slider-controls button { min-height: 44px; }
+  .client-logo-stage {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0;
+    padding-bottom: 16px;
+    perspective: none;
+  }
+  .client-logo-card {
+    flex: 0 0 clamp(220px, 42vw, 300px);
+    aspect-ratio: 1.42;
+    scroll-snap-align: start;
+    will-change: auto;
+  }
+}
+@media (max-width: 620px) {
+  .client-logo-card { flex-basis: min(82%, 300px); }
 }
 

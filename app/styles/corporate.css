@@ -194,3 +194,19 @@ section[id], article[id] { scroll-margin-top: 112px; }
   .hero-field-row { grid-template-columns: 1fr; gap: 0; }
   .tm-hero-footer { font-size: 11px; }
 }
+/* Stack before the fixed-width lead form squeezes the hero copy on tablets. */
+@media (max-width: 900px) {
+  .tm-hero { height: auto; min-height: 0; }
+  .tm-hero-content {
+    height: auto;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+    padding: 48px 0 112px;
+  }
+  .tm-hero-copy { min-width: 0; max-width: 620px; }
+  .tm-hero-copy h1 { font-size: clamp(40px, 7.5vw, 60px); overflow-wrap: normal; }
+  .tm-hero-copy > span { max-width: 520px; }
+  .tm-hero-content > .hero-lead-form { width: 100%; max-width: 560px; min-width: 0; justify-self: start; }
+}
