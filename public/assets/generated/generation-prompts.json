@@ -1,0 +1,123 @@
+[
+    {
+        "value":  [
+                      {
+                          "file":  "about-hero.webp",
+                          "scene":  "An Indian and international workforce planning team in a bright contemporary office, a standing woman explaining a physical project board to two seated colleagues, candid medium-wide editorial photograph. About a people-first recruitment company.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent-solutions website image, landscape 3:2 composition. An Indian and international workforce planning team in a bright contemporary office, a standing woman explaining a physical project board to two seated colleagues, candid medium-wide editorial photograph. About a people-first recruitment company. Natural skin textures, plausible hands, genuine professional body language, restrained neutral navy and warm grey palette with subtle plum accents matching an enterprise website. Main subjects within central 65% so image supports responsive cropping. No logos, no legible text, no watermark, no collage, no illustration, no artificial neon. Create a distinct original scene.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "services-hero.webp",
+                          "scene":  "A recruitment specialist interviewing a professional candidate across a desk in an elegant quiet meeting room, thoughtful eye contact, notebook and closed laptop. Candid editorial photograph illustrating talent recruitment services.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent-solutions website image, landscape 3:2. A recruitment specialist interviewing a professional candidate across a desk in an elegant quiet meeting room, thoughtful eye contact, notebook and closed laptop. Candid editorial photograph illustrating talent recruitment services. Natural skin textures and believable hands, genuine professional body language. Neutral navy and warm grey palette, subtle plum accents. Main subjects central with room for responsive cropping. No logos, legible text, watermark, collage, illustration or artificial neon.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "industries-hero.webp",
+                          "scene":  "A female industrial engineer wearing safety glasses and hard hat walking with a production supervisor through a clean modern manufacturing facility, real machinery, confident human focus. Editorial photograph illustrating workforce across industries.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent-solutions website image, landscape 3:2. A female industrial engineer wearing safety glasses and hard hat walking with a production supervisor through a clean modern manufacturing facility, real machinery, confident human focus. Editorial photograph illustrating workforce across industries. Natural skin textures and believable hands, genuine professional body language. Neutral navy and warm grey palette, subtle plum accents. Main subjects central with room for responsive cropping. No logos, legible text, watermark, collage, illustration or artificial neon.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "why-hero.webp",
+                          "scene":  "Close medium view of a talent consultant carefully reviewing a printed role brief with a hiring manager at a small table, attentive expressions, discreet laptop, natural documentary photograph illustrating precise hiring decisions.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent-solutions website image, landscape 3:2. Close medium view of a talent consultant carefully reviewing a printed role brief with a hiring manager at a small table, attentive expressions, discreet laptop, natural documentary photograph illustrating precise hiring decisions. Natural skin textures and believable hands, genuine professional body language. Neutral navy and warm grey palette, subtle plum accents. Main subjects central with room for responsive cropping. No logos, legible text, watermark, collage, illustration or artificial neon.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "contact-hero.webp",
+                          "scene":  "A friendly Indian client relationship professional seated at a tidy office desk during a headset call, natural mid-conversation expression, daylight through windows and green plants, editorial photograph illustrating a welcoming hiring enquiry.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent-solutions website image, landscape 3:2. A friendly Indian client relationship professional seated at a tidy office desk during a headset call, natural mid-conversation expression, daylight through windows and green plants, editorial photograph illustrating a welcoming hiring enquiry. Natural skin textures and believable hands, genuine professional body language. Neutral navy and warm grey palette, subtle plum accents. Main subjects central with room for responsive cropping. No logos, legible text, watermark, collage, illustration or artificial neon.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "about-story.webp",
+                          "scene":  "Two business professionals in a relaxed one-to-one listening conversation on lounge chairs beside an office window, one taking handwritten notes, warm candid documentary photograph about understanding a client\u0027s business.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent website story photograph, landscape 3:2. Two business professionals in a relaxed one-to-one listening conversation on lounge chairs beside an office window, one taking handwritten notes, warm candid documentary photograph about understanding a client\u0027s business. Natural skin and plausible hands, genuine body language, neutral navy and warm grey palette with subtle plum details. Keep main subjects central for a near-square website crop. No logos, legible text, watermarks, collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "services-story.webp",
+                          "scene":  "A hiring specialist studying a shortlist of anonymised candidate profile sheets on a table with a laptop, over-shoulder view with face in three-quarter profile, deliberate selection process, realistic editorial photography.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent website story photograph, landscape 3:2. A hiring specialist studying a shortlist of anonymised candidate profile sheets on a table with a laptop, over-shoulder view with face in three-quarter profile, deliberate selection process, realistic editorial photography. Natural skin and plausible hands, genuine body language, neutral navy and warm grey palette with subtle plum details. Keep main subjects central for a near-square website crop. No logos, legible text, watermarks, collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "industries-story.webp",
+                          "scene":  "Two data centre operations professionals inspecting server racks in a clean modern server aisle, one holding a tablet, authentic workwear and cables, natural photographic industrial reportage about specialist technical talent.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent website story photograph, landscape 3:2. Two data centre operations professionals inspecting server racks in a clean modern server aisle, one holding a tablet, authentic workwear and cables, natural photographic industrial reportage about specialist technical talent. Natural skin and plausible hands, genuine body language, neutral navy and warm grey palette with subtle plum details. Keep main subjects central for a near-square website crop. No logos, legible text, watermarks, collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "why-story.webp",
+                          "scene":  "A hiring coordinator guiding a candidate through next steps, gesturing to a simple paper checklist across a small meeting table, both engaged, side view with natural daylight, candid editorial photography about transparent hiring coordination.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent website story photograph, landscape 3:2. A hiring coordinator guiding a candidate through next steps, gesturing to a simple paper checklist across a small meeting table, both engaged, side view with natural daylight, candid editorial photography about transparent hiring coordination. Natural skin and plausible hands, genuine body language, neutral navy and warm grey palette with subtle plum details. Keep main subjects central for a near-square website crop. No logos, legible text, watermarks, collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "home-story.webp",
+                          "scene":  "A specialist joining a product team for a project kickoff, three professionals discussing a notebook and a laptop at a casual workbench in an airy office, spontaneous conversation, natural editorial photograph about building capable teams.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: premium corporate talent website story photograph, landscape 3:2. A specialist joining a product team for a project kickoff, three professionals discussing a notebook and a laptop at a casual workbench in an airy office, spontaneous conversation, natural editorial photograph about building capable teams. Natural skin and plausible hands, genuine body language, neutral navy and warm grey palette with subtle plum details. Keep main subjects central for a near-square website crop. No logos, legible text, watermarks, collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "home-cta.webp",
+                          "scene":  "A newly hired professional arriving at a bright office reception, welcomed by a colleague with a natural friendly handshake, full-body wide environmental editorial photograph, optimistic morning light.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A newly hired professional arriving at a bright office reception, welcomed by a colleague with a natural friendly handshake, full-body wide environmental editorial photograph, optimistic morning light. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "about-cta.webp",
+                          "scene":  "A small diverse group of colleagues walking together through a sunlit office courtyard after a meeting, candid movement and conversation, wide environmental editorial photograph about shared ambition.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A small diverse group of colleagues walking together through a sunlit office courtyard after a meeting, candid movement and conversation, wide environmental editorial photograph about shared ambition. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "services-cta.webp",
+                          "scene":  "An experienced executive and an HR adviser considering a workforce plan at a long oak desk, seen from a wide side angle, architectural office context, natural editorial photograph about choosing the right hiring model.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. An experienced executive and an HR adviser considering a workforce plan at a long oak desk, seen from a wide side angle, architectural office context, natural editorial photograph about choosing the right hiring model. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "industries-cta.webp",
+                          "scene":  "A retail store operations manager and a colleague checking stock in a sophisticated unbranded fashion store, racks of garments and clean display shelves, wide editorial photograph showing frontline and operational workforce.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A retail store operations manager and a colleague checking stock in a sophisticated unbranded fashion store, racks of garments and clean display shelves, wide editorial photograph showing frontline and operational workforce. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "why-cta.webp",
+                          "scene":  "A business owner and a workforce adviser exchanging a project folder after a productive discussion in a bright meeting space, wide natural editorial photograph about dependable long-term partnership.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A business owner and a workforce adviser exchanging a project folder after a productive discussion in a bright meeting space, wide natural editorial photograph about dependable long-term partnership. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "contact-cta.webp",
+                          "scene":  "A recruiter preparing for a client call beside an open notebook and a coffee in a warm quiet office, side profile, floor-to-ceiling windows with soft city background, wide editorial photograph about starting a hiring conversation.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A recruiter preparing for a client call beside an open notebook and a coffee in a warm quiet office, side profile, floor-to-ceiling windows with soft city background, wide editorial photograph about starting a hiring conversation. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "nav-solutions.webp",
+                          "scene":  "A mature talent adviser facilitating a skills workshop with two professionals at a high table, notebook and paper role cards, bright informal workspace, distinct candid editorial photograph.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. A mature talent adviser facilitating a skills workshop with two professionals at a high table, notebook and paper role cards, bright informal workspace, distinct candid editorial photograph. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      },
+                      {
+                          "file":  "nav-contact.webp",
+                          "scene":  "Close environmental portrait of a welcoming male Indian recruitment consultant beside an office window, holding a notebook, looking towards an unseen client with a natural warm smile, candid professional editorial photograph.",
+                          "prompt":  "Use case: photorealistic-natural. Asset type: enterprise staffing website editorial banner. Wide landscape 3:2 photo. Close environmental portrait of a welcoming male Indian recruitment consultant beside an office window, holding a notebook, looking towards an unseen client with a natural warm smile, candid professional editorial photograph. Distinct natural scene with authentic people, realistic skin and hands, restrained navy, grey and warm neutral colours with tiny plum accents. People grouped around the left-middle of frame, useful subject fully visible within left 60%, some breathing room. No logos, no legible text, no watermark, no collage or illustration.",
+                          "tool":  "built-in image_gen"
+                      }
+                  ],
+        "Count":  18
+    },
+    {
+        "file":  "home-who-we-are.webp",
+        "scene":  "Three talent consultants discussing a workforce plan around an office table.",
+        "prompt":  "Use case: photorealistic-natural. Asset type: replacement hero photograph for Ccentrik Global\u0027s Who we are / About page, landscape 3:2, 1440x960. Recreate the people-first recruitment teamwork subject as a fresh original editorial photograph: three Indian and international talent consultants in a refined sunlit contemporary office, a confident Indian woman in a muted plum blouse seated at the round oak table alongside two colleagues, thoughtfully discussing a workforce plan in a notebook. All three engaged with each other, candid relaxed expressions, believable hands and natural skin texture. Warm daylight, glass office partitions, understated plants, soft neutral stone, navy and plum palette. Eye-level medium-wide composition with all faces and hands fully inside the frame, breathing room around subjects. Premium human corporate photography, realistic optics and subtle depth. No text, no logos, no watermark, no infographic, no neon, no staged handshake, no board of headshots. This is illustrative brand imagery, not a portrayal of named real employees.",
+        "tool":  "built-in image_gen"
+    }
+]
+
+

@@ -1,0 +1,71 @@
+/* Keep the complete photo visible beside the copy, without cropping subjects. */
+.business-strip {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  background: #130f19;
+  color: #fff;
+}
+.business-strip-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  min-width: 0;
+}
+.business-strip-photo img { object-fit: contain; object-position: center; }
+.business-strip::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 480px;
+  height: 160px;
+  right: -90px;
+  bottom: -85px;
+  transform: rotate(-19deg);
+  background: repeating-linear-gradient(0deg, transparent 0 19px, rgba(255,255,255,.15) 19px 20px);
+  pointer-events: none;
+}
+.business-strip-content {
+  min-width: 0;
+  padding: clamp(36px, 4.5vw, 68px) var(--content-gutter) clamp(36px, 4.5vw, 68px) clamp(28px, 3.5vw, 56px);
+}
+.business-strip-content h2 {
+  max-width: 610px;
+  margin: 0 0 22px;
+  font: 600 clamp(32px, 3vw, 48px)/1.15 Manrope, sans-serif;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+.business-strip-content p {
+  max-width: 570px;
+  margin: 0 0 30px;
+  color: #f1edf3;
+  font-size: clamp(16px, 1.25vw, 19px);
+  line-height: 1.65;
+}
+.business-strip-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 55px;
+  padding: 16px 27px;
+  background: #fff;
+  color: #18141d;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color .2s ease;
+}
+.business-strip-button:hover { background: #e7deed; }
+.business-strip-button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+@media (max-width: 800px) {
+  .business-strip { grid-template-columns: minmax(0, 1fr); }
+  .business-strip-content { padding: 36px 7vw 48px; }
+  .business-strip-content h2 { font-size: clamp(30px, 7.8vw, 40px); max-width: 440px; margin-bottom: 18px; }
+  .business-strip-content p { font-size: 16px; margin-bottom: 25px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .business-strip-button { transition: none; }
+}

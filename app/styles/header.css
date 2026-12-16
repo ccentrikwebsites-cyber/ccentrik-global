@@ -1,0 +1,194 @@
+/* Reference-led enterprise header */
+.site-header {
+  height: 88px;
+  padding: 0 3.3vw;
+  background: #fff;
+  border-top: 1px solid #a9a9a9;
+  border-bottom: 0;
+  gap: 0;
+  box-shadow: none;
+}
+.site-header .logo {
+  margin: 0;
+  padding-right: 14px;
+  height: 54px;
+}
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 50px;
+  object-fit: contain;
+}
+/* Transparent logo: preserve the complete globe and wordmark. */
+.site-header .logo {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 68px;
+}
+.brand-logo-new {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+}
+.ccentrik-symbol {
+  width: 48px;
+  height: 48px;
+  position: relative;
+  display: block;
+}
+.ccentrik-symbol i {
+  position: absolute;
+  display: block;
+  background: #70258a;
+  transform: skewY(-20deg);
+}
+.ccentrik-symbol i:first-child {
+  width: 48px;
+  height: 31px;
+  left: 0;
+  top: 8px;
+}
+.ccentrik-symbol i:last-child {
+  width: 15px;
+  height: 31px;
+  right: -1px;
+  top: 8px;
+  background: #9b49b2;
+  -webkit-clip-path: polygon(55% 0, 100% 0, 45% 100%, 0 100%);
+  clip-path: polygon(55% 0, 100% 0, 45% 100%, 0 100%);
+}
+.site-header .logo-name {
+  font: 700 20px/0.8 Manrope;
+  color: #3d3941;
+  letter-spacing: 0.035em;
+}
+.site-header .logo-name small {
+  font: 500 8px/1 DM Sans;
+  letter-spacing: 0.28em;
+  color: #70258a;
+  margin-top: 7px;
+}
+.header-signature {
+  height: 54px;
+  border-left: 1px solid #eadde9;
+  padding-left: 14px;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #6b217f;
+}
+.header-signature strong {
+  font: 700 47px/0.8 Manrope;
+  letter-spacing: -0.12em;
+}
+.header-signature span {
+  font-size: 8px;
+  line-height: 1.2;
+  color: #6c666f;
+  letter-spacing: 0.03em;
+}
+.site-header .desktop-nav {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  height: 88px;
+}
+.site-header .desktop-nav a {
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(15px, 1.75vw, 27px);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #28242b;
+  white-space: nowrap;
+}
+.site-header .desktop-nav a:after {
+  bottom: 0;
+  background: #6f2588;
+}
+.search-action {
+  margin-left: 17px;
+  width: 49px;
+  height: 34px;
+  align-self: center;
+  border: 0;
+  border-right: 1px solid #e3dde4;
+  padding: 5px 18px 5px 0;
+}
+.locale-action {
+  width: 47px;
+  height: 29px;
+  margin-left: 16px;
+  align-self: center;
+  border: 1px solid #e2ddd5;
+  background: #faf8f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #29252d;
+}
+.locale-action span {
+  font-size: 19px;
+  line-height: 1;
+}
+.locale-action b {
+  font-size: 11px;
+  color: #a5243a;
+}
+.menu-toggle {
+  margin-left: 12px;
+}
+.mobile-menu {
+  top: 88px;
+}
+@media (max-width: 1200px) {
+  .site-header .desktop-nav a {
+    padding: 0 12px;
+    font-size: 11px;
+  }
+  .header-signature {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .site-header .desktop-nav {
+    display: none;
+  }
+  .site-header {
+    padding: 0 5vw;
+  }
+  .header-signature {
+    display: flex;
+  }
+  .search-action {
+    margin-left: auto;
+  }
+  .locale-action {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
+@media (max-width: 600px) {
+  .site-header {
+    height: 74px;
+  }
+  .brand-logo {
+    height: 42px;
+  }
+  .header-signature {
+    display: none;
+  }
+  .locale-action {
+    display: none;
+  }
+  .mobile-menu {
+    top: 74px;
+  }
+}
+

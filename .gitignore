@@ -1,0 +1,14 @@
+.next/
+.next-dev/
+.next-port-3000/
+.next-stale-*/
+node_modules/
+npm-debug.log*
+# Local Agent Context Map tooling; never commit or deploy.
+.agent-map/
+AGENTS.md
+scripts/agent-map.js
+scripts/agent-map-server.js
+
+# Secrets
+.env*.local

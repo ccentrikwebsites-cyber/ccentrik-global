@@ -1,0 +1,215 @@
+/* Single-row enterprise card rails */
+.lined-section {
+  position: relative;
+  background-color: #e8e3d9;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0,
+    transparent 42px,
+    rgba(255, 255, 255, 0.68) 43px,
+    rgba(255, 255, 255, 0.68) 44px
+  );
+  overflow: hidden;
+}
+.lined-section > * {
+  position: relative;
+  z-index: 1;
+}
+.card-slider {
+  position: relative;
+  min-width: 0;
+  padding-top: 8px;
+}
+.slider-controls {
+  position: static;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 0 4px 22px;
+  z-index: 3;
+}
+.slider-controls button {
+  flex: 0 0 auto;
+  width: 77px;
+  height: 34px;
+  border: 0;
+  border-radius: 22px;
+  background: #29251f;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.slider-controls button:focus-visible {
+  outline: 3px solid #8c54a4;
+  outline-offset: 3px;
+}
+.slider-track {
+  display: flex !important;
+  grid-template-columns: none !important;
+  gap: 20px !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 0 4px 12px;
+}
+.slider-track::-webkit-scrollbar {
+  display: none;
+}
+.slider-track > * {
+  flex: 0 0 clamp(245px, 22vw, 305px);
+  scroll-snap-align: start;
+}
+.tm-story-grid .tm-story {
+  flex-basis: clamp(330px, 43vw, 555px);
+  height: 470px;
+}
+.tm-industry-grid {
+  background: transparent;
+  border: 0;
+}
+.tm-industry-grid :is(a, article) {
+  min-height: 260px;
+  background: #fff;
+  border: 1px solid #ddd7cf;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.tm-industry-grid :is(a, article):after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: -35px;
+  bottom: 13px;
+  height: 55px;
+  background: repeating-linear-gradient(
+    -15deg,
+    transparent 0 7px,
+    #e8cbd7 8px 9px
+  );
+}
+.tm-industry-grid :is(a, article) > * {
+  position: relative;
+  z-index: 1;
+}
+.tm-industry-grid :is(a, article) > span {
+  font-size: 43px;
+  color: #70258a;
+}
+.tm-industry-grid h3 {
+  font: 600 17px Manrope, sans-serif;
+  text-transform: uppercase;
+  margin: 34px 0 10px;
+}
+.tm-industry-grid p {
+  font-size: 13px;
+  max-width: 230px;
+  line-height: 1.6;
+  color: #736c76;
+}
+.tm-industry-grid b {
+  margin-top: auto;
+  background: #70258a;
+}
+.tm-approach > div:last-child {
+  display: block;
+}
+.tm-approach-track article > p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+.approach-card-details {
+  display: grid;
+  gap: 9px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  color: #514658;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.approach-card-details li {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.approach-card-details li::before {
+  content: "";
+  flex: 0 0 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #9a7cab;
+}
+.approach-card-outcome {
+  margin-top: auto;
+  padding-bottom: 28px;
+  display: grid;
+  gap: 5px;
+}
+.approach-card-outcome > span {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #827188;
+}
+.approach-card-outcome strong {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--plum);
+}
+.inner-card-section {
+  padding-top: 80px;
+}
+.capability-grid {
+  padding: 0 !important;
+}
+.capability-grid article {
+  flex-basis: clamp(270px, 30vw, 385px);
+  min-height: 300px;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #d4ced5;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+}
+.capability-grid article h3 {
+  margin: 52px 0 16px;
+}
+.capability-grid article b {
+  margin-top: auto;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #70258a;
+  color: #fff;
+}
+@media (max-width: 700px) {
+  .lined-section {
+    background-size: auto;
+  }
+  .slider-controls {
+    margin-bottom: 18px;
+  }
+  .slider-controls button {
+    width: 63px;
+  }
+  .slider-track > * {
+    flex-basis: 82vw;
+  }
+  .tm-story-grid .tm-story {
+    flex-basis: 88vw;
+  }
+  .inner-card-section {
+    padding-top: 55px;
+  }
+}
+

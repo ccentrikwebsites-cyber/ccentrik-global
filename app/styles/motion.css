@@ -1,0 +1,122 @@
+/* Corporate motion system: deliberate entrances and quiet interaction feedback. */
+@keyframes corporate-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes corporate-image-arrive {
+  from {
+    opacity: 0.72;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes connected-drift {
+  0%,
+  100% {
+    transform: rotate(-25deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(-22deg) translate3d(6px, -5px, 0);
+  }
+}
+
+.inner-copy > * {
+  opacity: 0;
+  animation: corporate-rise 0.7s cubic-bezier(0.2, 0.75, 0.25, 1) forwards;
+}
+.inner-copy h1 {
+  animation-delay: 0.1s;
+}
+.inner-copy > p:last-child {
+  animation-delay: 0.2s;
+}
+.tm-rings > div {
+  animation: connected-drift 9s ease-in-out infinite;
+}
+.motion-reveal {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition:
+    opacity 0.72s cubic-bezier(0.2, 0.75, 0.25, 1),
+    transform 0.72s cubic-bezier(0.2, 0.75, 0.25, 1);
+  transition-delay: calc(var(--motion-order, 0) * 55ms);
+}
+.motion-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+.tm-button,
+.header-cta,
+.tm-inline-link {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+.tm-button:hover,
+.header-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px #1b0b2726;
+}
+.tm-inline-link:hover {
+  transform: translateX(4px);
+}
+.tm-story img,
+.tm-contact > img,
+.tm-feature-image img {
+  transition: transform 0.7s cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+.tm-story:hover img {
+  transform: scale(1.035);
+}
+.tm-industry-grid a,
+.tm-approach-track article,
+.capability-grid article {
+  transition:
+    transform 0.28s ease,
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+.tm-industry-grid a:hover,
+.tm-approach-track article:hover,
+.capability-grid article:hover {
+  transform: translateY(-5px);
+  border-color: #b7a9bc;
+  box-shadow: 0 16px 32px #2a163714;
+}
+.tm-cap-detail {
+  animation: corporate-rise 0.48s cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tm-hero > img,
+  .tm-hero-copy > p,
+  .tm-hero-copy h1,
+  .tm-hero-copy > span,
+  .tm-hero-copy > .tm-button,
+  .inner-copy > *,
+  .tm-rings > div,
+  .tm-cap-detail {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .motion-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero-form-more,
+  .hero-form-submit {
+    transition: none !important;
+  }
+}
+
