@@ -4,7 +4,7 @@ import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import CardSlider from "../components/CardSlider";
 import ClientSlider from "../components/ClientSlider";
-import HeroLeadForm from "../components/HeroLeadForm";
+import HeroSlider from "../components/HeroSlider";
 import GlobalSignal from "../components/GlobalSignal";
 import BusinessStrip from "../components/BusinessStrip";
 import { DirectorSequence } from "../components/DirectorStrip";
@@ -100,43 +100,7 @@ export default function Home() {
       <StructuredData data={pageGraph("/")} />
       <SiteHeader />
       <main>
-        <section className="tm-hero">
-          <Image
-            src="/assets/team.webp"
-            alt="Professionals collaborating"
-            fill
-            priority
-            sizes="100vw"
-          />
-          <div className="tm-hero-shade" />
-          <div className="tm-hero-content">
-          <div className="tm-hero-copy">
-            <p>Global Workforce &amp; Talent Solutions</p>
-            <h1>
-              The right talent.
-              <br />
-              <em>For what comes next.</em>
-            </h1>
-            <span>
-              From frontline professionals to executive leadership, build,
-              strengthen and scale your teams with confidence.
-            </span>
-            <Link className="tm-button hero-explore" href="#solutions">
-              Explore our solutions <b aria-hidden="true">&#8599;</b>
-            </Link>
-          </div>
-          <HeroLeadForm />
-          </div>
-          <div className="tm-hero-footer">
-            <strong>
-              Flexible workforce models. Thoughtful talent matching.
-            </strong>
-            <div>
-              <span>Business-focused delivery</span>
-              <Link href="/our-services">Explore solutions →</Link>
-            </div>
-          </div>
-        </section>
+        <HeroSlider />
 
         <div className="clients-scroll-pin" data-scroll-pin="clients">
           <section className="clients-pinned-panel tm-shell">
